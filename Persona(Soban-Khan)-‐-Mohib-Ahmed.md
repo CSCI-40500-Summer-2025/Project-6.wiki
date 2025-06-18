@@ -1,4 +1,4 @@
-**PERSONA - Soban a Account Executive. ** 
+**PERSONA - Soban a Account Executive**  
 Soban, age 30, is an account executive at a fast growing SaaS company. He lives in New York City and works remotely. He manages relationships with enterprise clients and leads product demos throughout the week. With a background in marketing, he is confident using a range of web based tools and platforms to stay efficient in his day to day role.
 
 After long work hours and back to back virtual meetings, Soban likes to unwind by watching his favorite shows. Over time, he has subscribed to several streaming platforms, but he is no longer sure which ones he actually uses. He is looking for a streamlined way to reduce costs without losing access to the shows he enjoys most. While comfortable with technology, he values simple interfaces and time saving tools that offer clear and personalized recommendations without needing to compare services manually.
